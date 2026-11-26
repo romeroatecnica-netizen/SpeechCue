@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SpeechCue — Occasion &amp; Tone Speech, Toast &amp; Conversation Writer</title>
+    <meta
+      name="description"
+      content="Write structured speeches, wedding toasts, funeral tributes, dinner remarks, and key conversations by tone—emotional, humorous, sarcastic, serene, or conversational. 100% private in your browser."
+    />
+    <meta
+      name="keywords"
+      content="speech generator by occasion and tone, wedding funeral toast dinner speech writer, write a speech by tone emotional humorous sarcastic, generador discursos boda funeral comida tono, speech cue cards"
+    />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+
+    <!-- Canonical & International Hreflang (Single Source of Truth: https://speechcue.bastelar.com) -->
+    <link rel="canonical" href="https://speechcue.bastelar.com/" />
+    <link rel="alternate" hreflang="x-default" href="https://speechcue.bastelar.com/" />
+    <link rel="alternate" hreflang="en" href="https://speechcue.bastelar.com/" />
+    <link rel="alternate" hreflang="es" href="https://speechcue.bastelar.com/?lang=es" />
+    <link rel="alternate" hreflang="fr" href="https://speechcue.bastelar.com/?lang=fr" />
+    <link rel="alternate" hreflang="de" href="https://speechcue.bastelar.com/?lang=de" />
+    <link rel="alternate" hreflang="pt" href="https://speechcue.bastelar.com/?lang=pt" />
+    <link rel="alternate" hreflang="ar" href="https://speechcue.bastelar.com/?lang=ar" />
+    <link rel="alternate" hreflang="hi" href="https://speechcue.bastelar.com/?lang=hi" />
+    <link rel="alternate" hreflang="ru" href="https://speechcue.bastelar.com/?lang=ru" />
+    <link rel="alternate" hreflang="zh" href="https://speechcue.bastelar.com/?lang=zh" />
+    <link rel="alternate" hreflang="ja" href="https://speechcue.bastelar.com/?lang=ja" />
+
+    <!-- OpenGraph & Twitter Social Cards -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="SpeechCue" />
+    <meta property="og:url" content="https://speechcue.bastelar.com/" />
+    <meta property="og:title" content="SpeechCue — Occasion &amp; Tone Speech, Toast &amp; Conversation Writer" />
+    <meta
+      property="og:description"
+      content="Generate 3-act speeches, wedding toasts, funeral tributes, and difficult conversation scripts by tone with aloud pacing metrics and local JSON storage."
+    />
+    <meta property="og:locale" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SpeechCue — Occasion &amp; Tone Speech, Toast &amp; Conversation Writer" />
+    <meta
+      name="twitter:description"
+      content="Generate 3-act speeches, wedding toasts, funeral tributes, and key conversation drafts by tone—100% locally in your browser."
+    />
+
+    <!-- Editorial Typography: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Initial Schema.org JSON-LD (dynamically localized at runtime by src/config/seo.ts) -->
+    <script type="application/ld+json" id="speechcue-jsonld">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "SpeechCue — Occasion & Tone Speech, Toast & Conversation Writer",
+            "url": "https://speechcue.bastelar.com/",
+            "applicationCategory": "WritingApplication",
+            "operatingSystem": "All",
+            "inLanguage": ["en", "es", "fr", "de", "pt", "ar", "hi", "ru", "zh", "ja"],
+            "description": "100% client-side speech, toast, and conversation draft generator by occasion and tone with 3-act structure diagram, aloud reading timer, and local JSON backup.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to write and pace a speech by occasion and tone",
+            "step": [
+              {
+                "@type": "HowToStep",
+                "name": "Select the occasion and tone",
+                "text": "Choose from six real-life moments (Wedding, Funeral, Meal, Key Conversation, Milestone, Work Farewell) and five calibrated tones (Emotional, Humorous, Sarcastic, Serene, Conversational)."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Personalize names, role, and concrete anecdote",
+                "text": "Add the recipient's name, your relationship, a specific shared memory or key point, and choose your target speaking duration (45s to 3m)."
+              },
+              {
+                "@type": "HowToStep",
+                "name": "Review the 3-act arc, rehearse aloud, and print",
+                "text": "Inspect the 3-act speech structure diagram, edit the draft directly, rehearse with the clean reading timer, and print cue cards or export to JSON."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Does SpeechCue send my personal names or stories to an AI server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. SpeechCue runs 100% deterministically inside your browser. Drafts, names, and notes stay in localStorage without API keys or server uploads."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How is reading time calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "SpeechCue estimates aloud speaking time at a natural conversational cadence (roughly 130 words per minute in alphabetic languages and calibrated character rates in Chinese and Japanese), factoring in pause cues."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#1E293B] antialiased selection:bg-[#1E40AF]/15 selection:text-[#1E40AF]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

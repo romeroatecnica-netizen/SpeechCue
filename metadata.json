@@ -1,0 +1,6 @@
+{
+  "name": "SpeechCue — Occasion & Tone Speech, Toast & Conversation Writer",
+  "description": "100% client-side speech, toast, and conversation draft generator by occasion and tone with 3-act SVG arc, aloud reading timer, local JSON storage, print layout, and 10 languages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
