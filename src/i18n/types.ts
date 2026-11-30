@@ -1,5 +1,6 @@
 import { DurationSeconds, OccasionId, ToneId } from '../types/speech';
 import { SeoPayload } from '../config/seo';
+import { AffiliateProductId } from '../config/affiliate';
 
 export interface OccasionCopy {
   label: string;
@@ -25,11 +26,11 @@ export interface GuideSectionCopy {
 }
 
 export interface AffiliateItemCopy {
+  id: AffiliateProductId;
   title: string;
   category: string;
   description: string;
   ctaLabel: string;
-  href: string;
 }
 
 export interface LocaleSpeechTemplates {
@@ -158,15 +159,11 @@ export interface LocaleBundle {
     importError: string;
     savedToast: string;
   };
-  ads: {
-    sponsoredLabel: string;
-    midSlotNote: string;
-    bottomSlotNote: string;
-  };
   toolkit: {
     title: string;
     subtitle: string;
     disclosure: string;
+    priceNote: string;
     items: AffiliateItemCopy[];
   };
   guide: {

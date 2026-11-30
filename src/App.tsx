@@ -39,7 +39,6 @@ import { Header } from './components/Header';
 import { SpeechStructureSvg } from './components/SpeechStructureSvg';
 import { ReadingModeModal } from './components/ReadingModeModal';
 import { SavedDraftsPanel } from './components/SavedDraftsPanel';
-import { AdSlot } from './components/AdSlot';
 import { ToolkitAffiliateSection } from './components/ToolkitAffiliateSection';
 import { EditorialSeoSection } from './components/EditorialSeoSection';
 
@@ -839,11 +838,13 @@ export default function App() {
           bundle={bundle}
         />
 
-        {/* Media.net Mid Placement (Zero-CLS reserved container) */}
-        <AdSlot
-          slotId="mid-editorial"
-          sponsoredLabel={bundle.ads.sponsoredLabel}
-          placeholderNote={bundle.ads.midSlotNote}
+        {/* High-Conversion Amazon.es Recommended Essentials (with product thumbnails & prices) */}
+        <ToolkitAffiliateSection
+          title={bundle.toolkit.title}
+          subtitle={bundle.toolkit.subtitle}
+          disclosure={bundle.toolkit.disclosure}
+          priceNote={bundle.toolkit.priceNote}
+          items={bundle.toolkit.items}
         />
 
         {/* Competitive Editorial SEO Guide & FAQ */}
@@ -854,21 +855,6 @@ export default function App() {
           faqTitle={bundle.guide.faqTitle}
           faqItems={bundle.seo.faqItems}
           privacyBanner={bundle.guide.privacyBanner}
-        />
-
-        {/* Contextual Speaker & Rehearsal Affiliate Toolkit */}
-        <ToolkitAffiliateSection
-          title={bundle.toolkit.title}
-          subtitle={bundle.toolkit.subtitle}
-          disclosure={bundle.toolkit.disclosure}
-          items={bundle.toolkit.items}
-        />
-
-        {/* Media.net Bottom Placement */}
-        <AdSlot
-          slotId="bottom-guide"
-          sponsoredLabel={bundle.ads.sponsoredLabel}
-          placeholderNote={bundle.ads.bottomSlotNote}
         />
       </main>
 
